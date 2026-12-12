@@ -1,0 +1,27 @@
+{
+  "name": "quantpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key BTC/ETH/SOL 60-minute probabilistic forecast, multi-asset RSI/EMA/ATR quant signals, and DeFi/Fear&Greed risk regime oracle via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "quantpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "btc-forecast",
+    "quant-signals",
+    "crypto-volatility",
+    "rsi-ema-atr",
+    "fear-and-greed",
+    "perp-basis",
+    "mcp",
+    "x402",
+    "usdc",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}
