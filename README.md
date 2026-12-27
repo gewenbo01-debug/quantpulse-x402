@@ -3,6 +3,8 @@
 Zero-API-key BTC/ETH/SOL 60-minute probabilistic forecast, multi-asset RSI-14/EMA/MACD/ATR quant signals, and Fear & Greed + DefiLlama macro risk regime oracle via Base USDC x402 & MCP.
 
 [![Glama MCP](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/quantpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/quantpulse-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-quantpulse-x402-acdeb1f6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-quantpulse-x402-acdeb1f6)
+
 
 ## Links
 
